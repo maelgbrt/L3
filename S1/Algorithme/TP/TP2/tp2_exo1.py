@@ -44,9 +44,6 @@ tri_rapide(tableau_test, 0, len(tableau_test) - 1)
 print(tableau_test)
 
 
-
-
-
 # Tri par tas
 def TriParTas(tab: list):
   # Note : tab[0] est une case factice (None) pour commencer les indices à 1
@@ -97,6 +94,8 @@ def AjouterTas(tab: list, p: int, x: int) -> int:
 
 # # Exemple d'utilisation :
 mon_tas = [None, 15, 10, 20,7,9,10,7,89,12]
+
+
 # p = 3  # nombre de nœuds actuels
 
 # # On récupère le nouveau p retourné par la fonction
@@ -110,6 +109,8 @@ mon_tas = [None, 15, 10, 20,7,9,10,7,89,12]
     
 TriParTas(mon_tas)
 print("mon tas : " , mon_tas)
+
+
 def tri_insertion(tab:list,i:int):
    k : int
    x : int
