@@ -109,6 +109,7 @@ mon_tas = [None, 15, 10, 20,7,9,10,7,89,12]
 # )  # Résultat attendu : 4 (le nombre de nœuds est bien passé à 4)
     
 TriParTas(mon_tas)
+
 print("mon tas : " , mon_tas)
 def tri_insertion(tab:list,i:int):
    k : int
