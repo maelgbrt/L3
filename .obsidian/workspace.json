@@ -93,12 +93,17 @@
             "id": "30f71db3c6e09b84",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "canvas",
               "state": {
-                "file": "Excalidraw/Drawing 2026-11-26 10.31.34.excalidraw.md"
+                "file": "Sans titre 2.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-11-26 10.31.34.excalidraw"
+              "icon": "lucide-layout-dashboard",
+              "title": "Sans titre 2"
             }
           }
         ],
@@ -164,8 +169,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "492987a08a025a52",
@@ -271,19 +275,28 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "30f71db3c6e09b84",
+  "active": "c3d617deff261461",
   "lastOpenFiles": [
-    "S1/Programmation c/TPs/TP2/code/tests/test_jeu.c",
-    "S1/Programmation c/TPs/TP2/code/tests/test_jeu",
-    "S1/Programmation c/TPs/TP2/code/tests",
-    "S1/Programmation c/TPs/TP2/GABORIT_BOUDJAJ.zip",
-    "S1/Programmation c/TPs/TP2/Compte rendu_INFO505_GABORIT_BOUDJAJ.pdf",
-    "S1/Algorithme/TP/cr_ex2.txt",
-    "S1/Algorithme/TP/TP3_4/exo2.py",
-    "S1/Algorithme/TP/TP3_4",
-    "S1/Logique/question2.v",
-    "S1/Logique/question 2.v",
-    "S1/Logique/question 2",
+    "S1/Genie Projet/scenario/personnages.md",
+    "S1/Genie Projet/scenario/evenements.md",
+    "S1/Genie Projet/scenario/README.md",
+    "S1/Genie Projet/scenario",
+    "S1/Genie Projet/editor/scenario/personnages.md",
+    "S1/Genie Projet/editor/scenario/evenements.md",
+    "S1/Genie Projet/editor/scenario/README.md",
+    "S1/Genie Projet/editor/scenario",
+    "S1/Genie Projet/editor/README.md?ref_type=heads",
+    "S1/Genie Projet/editor/vehicule.json",
+    "S1/Genie Projet/editor/events.json",
+    "S1/Genie Projet/editor/lieu.json",
+    "S1/Genie Projet/editor/Personnages.json",
+    "S1/Genie Projet/editor/test3.json",
+    "S1/Genie Projet/editor/src/view/component/TitleTextField.java",
+    "S1/Genie Projet/editor/src/view/component/ShapeComboBox.java",
+    "S1/Genie Projet/editor/README.md",
+    "S1/Genie Projet/evenement.md",
+    "Sans titre 1.canvas",
+    "Sans titre 2.canvas",
     "Excalidraw/Drawing 2026-11-26 10.31.34.excalidraw.md",
     "KleenPack/Shéma du Projet.md",
     "S1/Base Donnée Document/TP1/INFO509_TP1-20261118/RenduTP1 - GABORIT - BOUDJAJ.md",
@@ -312,9 +325,6 @@
     "hello.pdf.md",
     "Sans titre 1.md",
     "2026-09-23.md",
-    "S1/Automates/TD2.md",
-    "S1/Programmation c/Fiche Révision.md",
-    "S1/Automates/TD1.md",
-    "S1/OS/TD1.md"
+    "S1/Automates/TD2.md"
   ]
 }

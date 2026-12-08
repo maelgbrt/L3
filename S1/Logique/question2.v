@@ -83,7 +83,38 @@ End question3.
 
 Section question4.
   (* première loi de de Morgan :  ¬(P ∨ Q) ⇔ ¬P ∧ ¬Q *)
-  (* ... *)
+  Variable P Q : Prop.
+  Theorem deMorgan : ~(P \/ Q) <-> (~P /\ ~Q).
+Proof.
+  split .
+  - intro etape1.
+  split .
+  + intro etape11.
+  apply etape1.
+  left .
+  assumption .
+
+  + intro etape12.
+  apply etape1.
+  right.
+  assumption .
+
+  - intro etape2.
+  intro etape21.
+  destruct etape21.
+  destruct etape2.
+  + apply H0.
+  assumption.
+  + destruct etape2.
+  apply H1.
+  assumption .
+  Qed.
+
+   
+  
+
+
+
 
 End question4.
 
