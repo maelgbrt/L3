@@ -81,3 +81,81 @@ false.
 true .
 ```
 
+
+Question 8 
+```
+?- appartient1(2, [1,2,3]).
+true .
+
+?- appartient1(X, [1,2,3]).
+X = 1 ;
+X = 2 ;
+X = 3 ;
+false.
+
+?- appartient1(2,L).
+L = [2|_] ;
+L = [_, 2|_] ;
+L = [_, _, 2|_] ;
+L = [_, _, _, 2|_] ;
+L = [_, _, _, _, 2|_] ;
+L = [_, _, _, _, _, 2|_] ;
+L = [_, _, _, _, _, _, 2|_] ;
+L = [_, _, _, _, _, _, _, 2|_] ;
+L = [_, _, _, _, _, _, _, _, 2|...] ;
+L = [_, _, _, _, _, _, _, _, _|...] .
+
+?- appartient1(X,[Y,Z]).
+X = Y ;
+X = Z ;
+false.
+```
+```
+appartient2(2, [1,2,3]).
+true .
+
+?- appartient2(X, [1,2,3]).
+X = 3 .
+
+?- appartient2(X, [1,2,3]).
+X = 3 ;
+X = 2 ;
+X = 1.
+
+?- appartient2(2,L).
+ERROR: Stack limit (1.0Gb) exceeded
+ERROR:   Stack sizes: local: 0.8Gb, global: 0.1Gb, trail: 41.8Mb
+ERROR:   Stack depth: 5,475,557, last-call: 0%, Choice points: 5,475,550
+ERROR:   Possible non-terminating recursion:
+ERROR:     [5,475,557] user:appartient2(2, _32892450)
+ERROR:     [5,475,556] user:appartient2(2, [length:1|_32892476])
+   Exception: (5,475,556) appartient2(2, _32892376) ? creep
+   Exception: (5,475,555) appartient2(2, _32892370) ? Unknown option (h for help)
+   Exception: (5,475,555) appartient2(2, _32892370) ? creep
+   Exception: (5,475,554) appartient2(2, _32892364) ? 
+Action (h for help) ? 
+
+
+?- appartient2(X,[Y,Z]).
+X = Z ;
+X = Y.
+```
+
+
+```
+?- appartient3(2, [1,2,3]).
+true.
+
+?- appartient3(X, [1,2,3]).
+X = 1.
+
+?- appartient3(X,[Y,Z]).
+X = Y.
+
+?- appartient3(2,L).
+L = [2|_].
+```
+
+```
+Your code
+```
