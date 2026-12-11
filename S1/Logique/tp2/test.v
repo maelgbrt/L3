@@ -24,4 +24,4 @@ Proof.
     exists (g x).       (* règle ∃c *)
     unfold comp in H.
     (* ... *)
-Qed
+Qed .

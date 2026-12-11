@@ -122,3 +122,15 @@ X_3_carreau X_3_coeur X_3_pique X_3_trefle
 X_4_coeur X_4_pique X_4_trefle 
 
 Quand on teste, on a bien une unique solution.
+
+Question 5 :
+SATISFIABLE
+E_5_musicien E_5_tortue E_1_jaune E_1_jazz E_3_hardrock E_3_chat E_4_bois E_5_blanche E_3_chercheur E_3_brique E_1_footballeur E_2_immeuble E_2_classique 
+E_1_biere E_5_hiphop E_5_the E_3_soda E_1_poisson E_4_boulanger E_4_chanson E_2_architecte E_2_eau E_4_whisky E_2_hamster E_4_zebre 
+
+
+La formule est satisfiable. Le propriétaire du zèbre est le boulanger : il habite la maison 4, en bois, boit du whisky et écoute de la chanson française.
+
+Le bug se trouvait dans left_of : rien n'interdisait à a (ici la maison en bois) d'être en position 5, 
+alors qu'aucune maison n'est à sa droite, ce qui donnait une deuxième solution.
+Correction : ajouter la clause -E_5_a.
