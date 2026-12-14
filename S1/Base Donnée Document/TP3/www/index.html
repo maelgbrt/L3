@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Top 10 ventes produits</title>
+</head>
+<body>
+  <ul id="top10"></ul>
+
+  <script>
+    async function getProductsSales() {
+      const listEl = document.getElementById("top10");
+
+      try {
+        const res = await fetch("/products_sales");
+        if (!res.ok) {
+          throw new Error(`Erreur HTTP : ${res.status}`);
+        }
+
+        const datas = await res.json();
+        const top10 = datas.slice(0, 10);
+
+        listEl.innerHTML = "";
+
+        top10.forEach((element, index) => {
+          const li = document.createElement("li");
+          // Adapte les noms de champs selon la structure renvoyée par ton API
+          const label = typeof element === "object" && element !== null
+            ? `${element._id ?? "Produit"} : ${element.ca ?? element.total ?? ""}`
+            : String(element);
+
+          li.textContent = `${index + 1}. ${label}`;
+          listEl.appendChild(li);
+        });
+      } catch (error) {
+        console.error("Erreur", error);
+        listEl.textContent = "Impossible de charger les données.";
+      }
+    }
+
+    getProductsSales();
+  </script>
+</body>
+</html>
